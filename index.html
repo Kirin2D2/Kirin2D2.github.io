@@ -237,87 +237,71 @@
         </p>
       </section>
 
-    <section id="research">
-      <h2>Research</h2>
-      <ul>
-        <li>
-          <span class="item-title">Mechanistic Analysis of Racial Dialect in LLMs.</span>
-          State-of-the-art Large Language Models use dialect as a proxy to discriminate against racial groups. In a mechanistic interpretability study, we find that GPT-2 processes African American English (AAE) differently than Standard American English (SAE)--- its minimal computational subgraph for AAE overlaps only 25% with that of SAE. This is a larger driver of circuit divergence than prompting strategy.
-          <span class="note">(ongoing)</span>
-        </li>
-        <li>
-          <span class="item-title">Concept-aware Network Pruning</span>
-          Classical neural network pruning techniques overfit networks to spurious (and potentially biased) decision strategies. We develop Concept-aware Network Pruning (CNP), which targets semantically meaningful concepts for removal during the pruning process. CNP maintains out-of-distribution accuracy at up to 4x the compression rates of previous pruning methods.
-          [<a href="https://xai4cv-workshop.github.io/xai4cv2026/assets/papers/PP29.pdf" target="_blank" rel="noopener">Paper (XAI4CV @ CVPR 2026)</a>]
-          [<a href="https://xai4cv-workshop.github.io/xai4cv2026/assets/posters/PS29.pdf" target="_blank" rel="noopener">Poster</a>]
-          [<a href="https://github.com/KirinDanek/NCP.v2" target="_blank" rel="noopener">Code</a>]
-        </li>
-
-          <li>
-          <span class="item-title">CogniSplit: LLM-mediated collaboration.</span>
-          Distributing work among members of a team during collaborative tasks with complex dependencies (e.g., cooking, building) causes cognitive overload. In cognitive science, distributed cognition theory suggests that by offloading this burden to the environment can reduce stress and improve time and cognitive efficiency. We analyze the ability of LLMs to effectively distribute group cognition via a web app ("CogniSplit") and a 36-participant user study. Cognisplit reduced initial coordination time by 77% and task completion time by 49%.
-          [<a href="preprints/CogniSplit_preprint.pdf" target="_blank" rel="noopener">Paper (Preprint)</a>]
-          [<a href="https://github.com/haoteng10/cognisplit" target="_blank" rel="noopener">Code</a>]
-        </li>
-        
-        <li>
-          <span class="item-title">ProxyFinder.</span>
-          Political scientists use large-scale survey data to measure ongoing trends in populations; however, every additional question they wish to ask a survey respondent incurs cognitive load on the respondent. As such, many survey datasets exclude variables that are critical to political science studies. We introduce a transfer learning-based method that identifies suitable proxy variables for missing constructs that maximize alignment with the target construct while minimizing alignment with related, but semantically different constructs. Our algorithm, ProxyFinder, identifies optimal proxies with 92% frequency under Monte Carlo testing.  
-          [<a href="preprints/ProxyFinder_MPSA2025.pdf" target="_blank" rel="noopener">Paper (MPSA 2025)</a>]
-          [<a href="https://github.com/Kirin2D2/ProxyFinder" target="_blank" rel="noopener">Code</a>]
-        </li>
-    
-      </ul>
-    </section>
-
-      <section id="preprints">
-        <h2>Preprints</h2>
+      <section id="publications">
+        <h2>Publications and Presentations</h2>
         <ul>
           <li>
-            <span class="item-title">Extracting African American English Circuits from GPT-2.</span>
-            Kirin Danek, Palzom Lhamo, Cindy Tong.
-            [<a href="preprints/AAE_circuits.pdf" target="_blank" rel="noopener">PDF</a>]
-          </li>
-          <li>
-            <span class="item-title">Auditing LLMs for Academic Citation Hallucinations in African American English.</span>
-            Kirin Danek, Sri Indla, Fatiha Haider.
-            [<a href="preprints/AAE_hallucination.pdf" target="_blank" rel="noopener">PDF</a>]
-          </li>
-          <li>
-            <span class="item-title">CogniSplit: LLM-Mediated Instruction Distribution for Effective Collaboration.</span>
-            Seungho Lee, Hao Teng, Kirin Danek, Lauren W. Wang, Ching-Yi Tsai, Parastoo Abtahi.
-            [<a href="preprints/CogniSplit_preprint.pdf" target="_blank" rel="noopener">PDF</a>]
+            <span class="item-title">Concept-Aware Pruning via Disentangled Subspaces for Robust Convolutional Networks.</span>
+            <strong>Kirin Danek</strong>, Vikram Ramaswamy.
+            XAI4CV Workshop at CVPR 2026 (poster).
+            [<a href="https://xai4cv-workshop.github.io/xai4cv2026/assets/papers/PP29.pdf" target="_blank" rel="noopener">Paper</a>]
+            [<a href="https://xai4cv-workshop.github.io/xai4cv2026/assets/posters/PS29.pdf" target="_blank" rel="noopener">Poster</a>]
+            [<a href="https://github.com/Kirin2D2/NCP.v2" target="_blank" rel="noopener">Code</a>]
           </li>
           <li>
             <span class="item-title">ProxyFinder: Proxy Selection in Divergent Data Sets by Methodological Prediction and Correlation Reduction.</span>
-            Kirin Danek, James Daniels, Howard Lavine, Christopher S. Parker. MPSA 2025.
+            <strong>Kirin Danek</strong>, James Daniels, Howard Lavine, Christopher S. Parker.
+            Midwest Political Science Association (MPSA) Annual Meeting, 2025 (oral).
             [<a href="preprints/ProxyFinder_MPSA2025.pdf" target="_blank" rel="noopener">PDF</a>]
-          </li>
-        </ul>
-      </section>
-
-      <section id="talks">
-        <h2>Talks</h2>
-        <ul>
-          <li>
-            <span class="item-title">Concept-aware Network Pruning.</span> CVPR 2026 XAI4CV workshop (poster).
-          </li>
-          <li>
-            <span class="item-title">ProxyFinder: Proxy Selection in Divergent Data Sets by Methodological Prediction and Correlation Reduction.</span> MPSA 2025 (oral).
-          </li>
-          <li>
-            <span class="item-title">ProxyFinder: Using Deep Learning to Identify Stand-ins for Unmeasured Survey Variables in Political Science</span> Princeton Research Day 2025 (virtual, oral).
-            [<a href="https://mediacentral.princeton.edu/media/ProxyFinder%3A+Using+Deep+Learning+to+Identify+Stand-ins+for+Unmeasured+Survey+Variables+in+Political+Science%2C+Kirin+Danek%2C+UG+26+%2812552%29/1_xt8cfs0b" target="_blank" rel="noopener">Recording</a>]
+            [<a href="https://github.com/Kirin2D2/ProxyFinder" target="_blank" rel="noopener">Code</a>]
           </li>
         </ul>
       </section>
       
 
+    <section id="research">
+      <h2>Select Projects</h2>
+      <ul>
+        <li>
+          <span class="item-title">Concept-aware Network Pruning</span>
+          Classical neural network pruning techniques overfit networks to spurious (and potentially biased) decision strategies. We develop Concept-aware Network Pruning (CNP), which targets mechanistic concept representations for removal during the pruning process. CNP maintains out-of-distribution accuracy at up to 4x the compression rates of previous pruning methods on ResNet-50 and VGG-16.
+          [<a href="https://xai4cv-workshop.github.io/xai4cv2026/assets/papers/PP29.pdf" target="_blank" rel="noopener">Paper (XAI4CV @ CVPR 2026)</a>]
+          [<a href="https://xai4cv-workshop.github.io/xai4cv2026/assets/posters/PS29.pdf" target="_blank" rel="noopener">Poster</a>]
+          [<a href="https://github.com/KirinDanek/NCP.v2" target="_blank" rel="noopener">Code</a>]
+        </li>
+
+        <li>
+          <span class="item-title">Concept2Concept: Auditing Text-to-Image Generators</span>
+          Text-to-image models can learn biased concept associations, which is hard to catch by inspecting images one at a time. I built a Python package that implements the Concept2Concept framework (Abdel Magid et al.) for concept-level audits. It generates or loads images, detects the concepts in them, and measures how often those concepts appear and co-occur across prompts. 
+          <span class="note">(ongoing)</span>
+          [<a href="https://github.com/Kirin2D2/concept_to_concept" target="_blank" rel="noopener">Code</a>]
+        </li>
+        
+        <li>
+          <span class="item-title">ProxyFinder.</span>
+          Political scientists use large-scale survey data to measure ongoing trends in populations; however, every additional question they wish to ask a survey respondent incurs cognitive load on the respondent. As such, many survey datasets exclude variables that are critical to political science studies. We introduce an imputation-based method that identifies suitable proxy variables for missing constructs that maximize alignment with the target construct while minimizing alignment with related, but semantically different constructs.   
+          [<a href="preprints/ProxyFinder_MPSA2025.pdf" target="_blank" rel="noopener">Paper (MPSA 2025)</a>]
+          [<a href="https://github.com/Kirin2D2/ProxyFinder" target="_blank" rel="noopener">Code</a>]
+        
+        </li>
+            <li>
+          <span class="item-title">Mechanistic Analysis of Racial Dialect in LLMs (Course project: COS484, Princeton).</span>
+          State-of-the-art Large Language Models use dialect as a proxy to discriminate against racial groups. In a mechanistic interpretability study, we find that GPT-2 processes African American English (AAE) differently than Standard American English (SAE)--- its minimal computational subgraph for AAE overlaps only 25% with that of SAE. This is a larger driver of circuit divergence than prompting strategy. 
+        </li>
+        </li>
+            <li>
+          <span class="item-title">Auditing LLMs for Academic Citation Hallucinations in African American English (Course project: COS534, Princeton).</span>
+          State-of-the-art Large Language Models use dialect as a proxy to discriminate against racial groups. In a mechanistic interpretability study, we find that GPT-2 processes African American English (AAE) differently than Standard American English (SAE)--- its minimal computational subgraph for AAE overlaps only 25% with that of SAE. This is a larger driver of circuit divergence than prompting strategy. 
+        </li>
+        
+      </ul>
+    </section>      
+
       <section id="skills">
         <h2>Skills</h2>
         <p><span class="item-title">Languages:</span> Python, Java, C/C++, Go, Rust, R, SQL</p>
-        <p><span class="item-title">Libraries and tools:</span> PyTorch, TensorFlow, Pandas, Git/GitHub, Unix/Linux, Bash, LaTeX, Stata, VS Code, JetBrains, Emacs</p>
-        <p><span class="item-title">Research areas:</span> Explainable AI, AI alignment, algorithmic fairness, human-computer interaction, representation learning, computational social science</p>
+        <p><span class="item-title">Libraries and tools:</span> PyTorch, TensorFlow, Pandas, Git/GitHub, Unix/Linux, Bash, LaTeX, Snowflake, Stata, VS Code </p>
+        <p><span class="item-title">Research areas:</span> Explainable AI, algorithmic fairness, human-computer interaction, representation learning, computational social science, AI safety</p>
       </section>
 
       <section id="contact">
